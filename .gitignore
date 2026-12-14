@@ -1,0 +1,9 @@
+# build outputs
+build/
+dist/
+module/zygisk/
+jni/hooker_dex.h
+
+# local toolchains / deps fetched by setup.ps1
+.zygisk-build/
+.toolchain/
